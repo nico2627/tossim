@@ -1,0 +1,11 @@
+Mote-to-Mote Radio Communication in TOSSIM
+
+TOSSIM is a simulator for TinyOS that allows sensor network applications to run on a computer without using real hardware. In TOSSIM, sensor nodes called motes communicate with each other through a simulated radio model.
+
+When a mote sends a message, the packet is passed to the TOSSIM radio model. The simulator checks the connectivity graph, which defines which motes are connected and the signal strength between them. Based on this information, TOSSIM decides which motes can receive the transmitted packet.
+
+If the signal strength between motes is strong enough, the receiving mote gets the packet and a receive event is triggered to process the message. If the signal is weak or interference occurs, the packet may be lost.
+
+TOSSIM also uses noise models to simulate real wireless conditions such as interference and packet loss. This helps in testing the behavior of wireless sensor networks realistically.
+
+In summary, mote-to-mote radio communication in TOSSIM simulates wireless packet transmission between sensor nodes using a software-based radio model, connectivity information, and noise simulation.
